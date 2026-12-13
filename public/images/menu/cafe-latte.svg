@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Cafe Latte">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EFE2D0"/>
+      <stop offset="100%" stop-color="#D1B392"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="42%" r="55%">
+      <stop offset="0%" stop-color="#FFF8EE" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#FFF8EE" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#231208" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <rect width="400" height="300" fill="url(#glow)"/>
+  <path d="M0 232 Q200 218 400 232 L400 300 L0 300 Z" fill="#2B180E" opacity="0.22"/>
+  <g opacity="0.14" stroke="#FBF5EA" stroke-width="1.2" fill="none">
+    <path d="M20 26 L32 18 L44 26 L32 34 Z M54 26 L66 18 L78 26 L66 34 Z"/>
+  </g>
+  
+    <ellipse cx="200" cy="228" rx="86" ry="18" fill="#FBF5EA" filter="url(#shadow)"/>
+    <path d="M154 94 L246 94 L232 214 Q230 224 200 224 Q170 224 168 214 Z" fill="#FFFDF9" fill-opacity="0.85" stroke="#D9C5AD" stroke-width="2"/>
+    <path d="M160 120 L240 120 L230 210 Q228 218 200 218 Q172 218 170 210 Z" fill="#D7B18A"/>
+    <path d="M165 162 L235 162 L230 210 Q228 218 200 218 Q172 218 170 210 Z" fill="#7D4B2A"/>
+    <ellipse cx="200" cy="118" rx="40" ry="11" fill="#FFF9F0"/>
+    <path d="M184 118 Q200 108 216 118 Q200 126 184 118 Z" fill="#A76B3E" opacity="0.75"/>
+    <path d="M244 126 Q268 126 266 156 Q264 182 236 182" fill="none" stroke="#F9F3EA" stroke-width="8" stroke-linecap="round"/>
+  
+</svg>

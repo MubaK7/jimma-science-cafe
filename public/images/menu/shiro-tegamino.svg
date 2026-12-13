@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Shiro Tegamino">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EADBC8"/>
+      <stop offset="100%" stop-color="#C6A37E"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="42%" r="55%">
+      <stop offset="0%" stop-color="#FFF8EE" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#FFF8EE" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#231208" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <rect width="400" height="300" fill="url(#glow)"/>
+  <path d="M0 232 Q200 218 400 232 L400 300 L0 300 Z" fill="#2B180E" opacity="0.22"/>
+  <g opacity="0.14" stroke="#FBF5EA" stroke-width="1.2" fill="none">
+    <path d="M20 26 L32 18 L44 26 L32 34 Z M54 26 L66 18 L78 26 L66 34 Z"/>
+  </g>
+  
+    <ellipse cx="200" cy="168" rx="118" ry="76" fill="#D9CCBA" stroke="#B9A48C" stroke-width="2" filter="url(#shadow)"/>
+    <ellipse cx="200" cy="168" rx="104" ry="64" fill="#E5DACB"/>
+    <circle cx="200" cy="166" r="56" fill="#5C341E" stroke="#3B2417" stroke-width="5"/>
+    <circle cx="200" cy="166" r="46" fill="#CE5927"/>
+    <circle cx="186" cy="156" r="6" fill="#E67D38"/><circle cx="214" cy="172" r="5" fill="#E67D38"/>
+    <ellipse cx="200" cy="166" rx="10" ry="5" fill="#3A7747" transform="rotate(-25 200 166)"/>
+  
+</svg>

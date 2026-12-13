@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Macchiato">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EADBC7"/>
+      <stop offset="100%" stop-color="#C9A984"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="42%" r="55%">
+      <stop offset="0%" stop-color="#FFF8EE" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#FFF8EE" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#231208" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <rect width="400" height="300" fill="url(#glow)"/>
+  <path d="M0 232 Q200 218 400 232 L400 300 L0 300 Z" fill="#2B180E" opacity="0.22"/>
+  <g opacity="0.14" stroke="#FBF5EA" stroke-width="1.2" fill="none">
+    <path d="M20 26 L32 18 L44 26 L32 34 Z M54 26 L66 18 L78 26 L66 34 Z"/>
+  </g>
+  
+    <ellipse cx="200" cy="222" rx="86" ry="22" fill="#FBF5EA" stroke="#D6C2A8" stroke-width="2" filter="url(#shadow)"/>
+    <ellipse cx="200" cy="218" rx="58" ry="13" fill="#E8DAC6"/>
+    <path d="M152 122 L248 122 L236 206 Q234 218 200 218 Q166 218 164 206 Z" fill="#FFFDF9" fill-opacity="0.88" stroke="#D5BFA5" stroke-width="2"/>
+    <path d="M159 156 L241 156 L234 202 Q232 212 200 212 Q168 212 166 202 Z" fill="#5C341E"/>
+    <path d="M156 135 L244 135 L241 160 L159 160 Z" fill="#B67A4B"/>
+    <ellipse cx="200" cy="126" rx="46" ry="12" fill="#FFF8EE"/>
+    <circle cx="196" cy="125" r="16" fill="#D9A46F" opacity="0.5"/>
+    <path d="M246 138 Q272 138 270 162 Q268 184 240 184" fill="none" stroke="#F7EFE4" stroke-width="8" stroke-linecap="round"/>
+    <path d="M184 96 Q178 78 188 64 M206 92 Q200 72 212 58" fill="none" stroke="#8C6247" stroke-width="2.5" stroke-linecap="round" opacity="0.45"/>
+  
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Fresh Mint Lemonade">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EBF0DF"/>
+      <stop offset="100%" stop-color="#C8D6B4"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="42%" r="55%">
+      <stop offset="0%" stop-color="#FFF8EE" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#FFF8EE" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#231208" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <rect width="400" height="300" fill="url(#glow)"/>
+  <path d="M0 232 Q200 218 400 232 L400 300 L0 300 Z" fill="#2B180E" opacity="0.22"/>
+  <g opacity="0.14" stroke="#FBF5EA" stroke-width="1.2" fill="none">
+    <path d="M20 26 L32 18 L44 26 L32 34 Z M54 26 L66 18 L78 26 L66 34 Z"/>
+  </g>
+  
+    <ellipse cx="200" cy="240" rx="64" ry="14" fill="#2B180E" opacity="0.16"/>
+    <path d="M156 80 L244 80 L232 228 Q230 236 200 236 Q170 236 168 228 Z" fill="#FFFFFF" fill-opacity="0.75" stroke="#C9D4BC" stroke-width="2" filter="url(#shadow)"/>
+    <path d="M161 114 L239 114 L230 224 Q228 230 200 230 Q172 230 170 224 Z" fill="#E9DF6B" opacity="0.85"/>
+    <circle cx="196" cy="158" r="20" fill="#F5E95B" stroke="#FFFDF0" stroke-width="3"/>
+    <ellipse cx="212" cy="124" rx="14" ry="7" fill="#2F6B4F" transform="rotate(-25 212 124)"/>
+    <ellipse cx="188" cy="126" rx="12" ry="6" fill="#3F8865" transform="rotate(20 188 126)"/>
+    <circle cx="184" cy="192" r="3" fill="#FFF" opacity="0.7"/>
+    <circle cx="214" cy="180" r="2.5" fill="#FFF" opacity="0.7"/>
+    <rect x="214" y="48" width="7" height="135" rx="3.5" transform="rotate(11 218 115)" fill="#2F6B4F"/>
+  
+</svg>
